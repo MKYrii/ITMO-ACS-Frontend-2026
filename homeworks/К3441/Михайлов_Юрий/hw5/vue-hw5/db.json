@@ -23,6 +23,12 @@
       "text": "67",
       "userId": 1,
       "id": "yT5iVBYVhuw"
+    },
+    {
+      "name": "название",
+      "text": "текст",
+      "userId": 1,
+      "id": "8Jg-1_flh-g"
     }
   ],
   "$schema": "./node_modules/json-server/schema.json"
