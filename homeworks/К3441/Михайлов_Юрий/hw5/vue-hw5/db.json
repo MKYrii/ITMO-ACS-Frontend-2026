@@ -1,0 +1,29 @@
+{
+  "notes": [
+    {
+      "id": "1",
+      "name": "Первая заметка",
+      "text": "Тестовый тест",
+      "userId": 1
+    },
+    {
+      "name": "55",
+      "text": "55",
+      "userId": 1,
+      "id": "QoCu3ThBjSw"
+    },
+    {
+      "name": "123",
+      "text": "67",
+      "userId": 1,
+      "id": "VWYTHk4eWWk"
+    },
+    {
+      "name": "67",
+      "text": "67",
+      "userId": 1,
+      "id": "yT5iVBYVhuw"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

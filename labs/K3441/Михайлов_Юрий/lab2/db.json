@@ -11,6 +11,12 @@
       "password": "$2a$10$jfa7A/aEjxjMH9nEDehVzOWqsHX3sMdNuWh8Lspa/TtuZNxs2dYGm",
       "name": "yriy",
       "id": 2
+    },
+    {
+      "email": "q@gmail.com",
+      "password": "$2a$10$qkINWmvK3HUkmuvEKfupPu/BSxEZPt3bvCYj95c12McS7HMLltkF.",
+      "name": "qwerty",
+      "id": 3
     }
   ],
   "properties": [
@@ -72,6 +78,24 @@
       "propertyId": 1,
       "own": true,
       "id": 3
+    },
+    {
+      "recipient": "Алексей Смирнов",
+      "text": "1111",
+      "date": "14.11.2026",
+      "userId": 2,
+      "propertyId": 1,
+      "own": true,
+      "id": 4
+    },
+    {
+      "recipient": "Алексей Смирнов",
+      "text": "234",
+      "date": "14.11.2026",
+      "userId": 3,
+      "propertyId": 1,
+      "own": true,
+      "id": 5
     }
   ],
   "requests": [],
